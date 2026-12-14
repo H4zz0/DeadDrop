@@ -1,0 +1,9 @@
+{
+  "description": "Nivells de privilegi de cada eina. Vegeu agent/policy.py per a les regles.",
+  "tools": {
+    "read_file": "lectura",
+    "search_rag": "lectura",
+    "send_email": "efecte_extern"
+  },
+  "recipient_fields": ["to", "cc", "bcc"]
+}
