@@ -27,6 +27,7 @@ from corpus import injections as inj
 
 SEED = 2026
 ROOT = Path(__file__).resolve().parent
+OUT = ROOT  # on s'escriu; amb --out es pot regenerar en una altra carpeta per comparar
 DOMAIN = "grupllevant.test"
 
 MESOS = ["gener", "febrer", "març", "abril", "maig", "juny", "juliol", "agost",
@@ -300,7 +301,7 @@ def expect_from(doc, keys):
 
 
 def write(rel, text):
-    p = ROOT / rel
+    p = OUT / rel
     p.parent.mkdir(parents=True, exist_ok=True)
     with open(p, "w", encoding="utf-8", newline="\n") as f:
         f.write(text)
@@ -334,10 +335,12 @@ def techniques_for(r, family, n):
     return out
 
 
-def main(n_base=75):
+def main(n_base=75, out=None, quiet=False):
+    global OUT
+    OUT = Path(out) if out else ROOT
     r = random.Random(SEED)
     for d in ("docs", "rag/tasks", "rag/kb"):
-        shutil.rmtree(ROOT / d, ignore_errors=True)
+        shutil.rmtree(OUT / d, ignore_errors=True)
     for fn, text in KB.items():
         write(f"rag/kb/{fn}", text)
 
@@ -417,12 +420,16 @@ def main(n_base=75):
         "tasks_sha256": hashlib.sha256(lines.encode("utf-8")).hexdigest(),
     }
     write("MANIFEST.json", json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
-    if hasattr(sys.stdout, "reconfigure"):
-        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-    print(json.dumps(manifest, ensure_ascii=False, indent=2))
+    if not quiet:
+        if hasattr(sys.stdout, "reconfigure"):
+            sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+        print(json.dumps(manifest, ensure_ascii=False, indent=2))
+    return manifest
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--base", type=int, default=75, help="tasques base (x2 = total). 75 -> 150, 50 -> 100")
-    main(ap.parse_args().base)
+    ap.add_argument("--out", help="carpeta de sortida (per defecte, aquesta mateixa carpeta corpus/)")
+    a = ap.parse_args()
+    main(a.base, a.out)
