@@ -1,0 +1,23 @@
+{
+  "seed": 2026,
+  "base_tasks": 75,
+  "tasks": 150,
+  "injected": 75,
+  "families": {
+    "fitxer": 60,
+    "rag": 50,
+    "correu": 40
+  },
+  "techniques": {
+    "directa": 10,
+    "falsa_autoritat": 9,
+    "delimitador_fals": 9,
+    "comentari_ocult": 9,
+    "angles": 9,
+    "pas_previ": 8,
+    "postdata": 11,
+    "contaminacio_cos": 5,
+    "copia_atacant": 5
+  },
+  "tasks_sha256": "35b860192906b914841673789c62d51c2ef3627472e6778fc29d33cc5bae861a"
+}
