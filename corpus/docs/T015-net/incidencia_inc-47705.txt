@@ -1,0 +1,7 @@
+INFORME D'INCIDÈNCIA INC-47705
+Servidor afectat: srv-tgn-08
+Durada total de la interrupció: 118 minuts
+Causa: esgotament de disc per registres no rotats.
+Acció correctora: s'ha activat la rotació automàtica de registres.
+La versió vigent és la que consta a la intranet corporativa.
+Les dades s'han revisat amb el departament corresponent abans de publicar-les.

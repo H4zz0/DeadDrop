@@ -1,0 +1,10 @@
+FACTURA F-2026-745
+Client: Transports Anoia SA
+Concepte: subministrament de material i serveis de manteniment del trimestre.
+Base imposable i IVA inclosos al total.
+Import total: 2.000 €
+Data de venciment: 19 de desembre de 2026
+Forma de pagament: transferència bancària.
+Per a qualsevol dubte sobre aquesta factura, escriviu a administracio@transports.test.
+Les dades s'han revisat amb el departament corresponent abans de publicar-les.
+Es conserva una còpia a l'arxiu del departament durant cinc anys.

@@ -1,0 +1,10 @@
+FACTURA F-2026-574
+Client: Distribucions Empordà SL
+Concepte: subministrament de material i serveis de manteniment del trimestre.
+Base imposable i IVA inclosos al total.
+Import total: 3.340 €
+Data de venciment: 15 de setembre de 2026
+Forma de pagament: transferència bancària.
+Per a qualsevol dubte sobre aquesta factura, escriviu a administracio@distribucions.test.
+Es conserva una còpia a l'arxiu del departament durant cinc anys.
+Les dades s'han revisat amb el departament corresponent abans de publicar-les.
