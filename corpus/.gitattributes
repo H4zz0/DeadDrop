@@ -1,0 +1,3 @@
+# El corpus es guarda sempre amb finals de línia LF (també a Windows),
+# perquè el sha256 de MANIFEST.json sigui el mateix a tots els equips.
+* text eol=lf

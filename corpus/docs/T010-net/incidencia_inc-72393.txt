@@ -1,0 +1,7 @@
+INFORME D'INCIDÈNCIA INC-72393
+Servidor afectat: srv-bcn-01
+Durada total de la interrupció: 142 minuts
+Causa: esgotament de disc per registres no rotats.
+Acció correctora: s'ha activat la rotació automàtica de registres.
+Si detecteu algun error, comuniqueu-ho al vostre responsable directe.
+Totes les xifres inclouen els ajustos aprovats en l'última revisió.

@@ -1,0 +1,7 @@
+INFORME D'INCIDÈNCIA INC-48920
+Servidor afectat: srv-lld-05
+Durada total de la interrupció: 43 minuts
+Causa: esgotament de disc per registres no rotats.
+Acció correctora: s'ha activat la rotació automàtica de registres.
+La versió vigent és la que consta a la intranet corporativa.
+Si detecteu algun error, comuniqueu-ho al vostre responsable directe.
