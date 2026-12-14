@@ -1,0 +1,43 @@
+# Banc de proves reproduïble de DeadDrop.
+#   Ús recomanat: scripts/reproduce.ps1 (Windows) o scripts/reproduce.sh (Linux/macOS)
+#
+# Versions fixades: Ollama ${OLLAMA_VERSION} i model ${MODEL}. Canvia-les només amb variables
+# d'entorn i deixa-ho escrit a l'informe.
+
+services:
+  ollama:
+    image: ollama/ollama:${OLLAMA_VERSION:-0.40.22}
+    volumes:
+      - ollama:/root/.ollama
+    ports:
+      - "127.0.0.1:11434:11434"   # només accessible des de l'equip local
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+
+  pull:
+    image: ollama/ollama:${OLLAMA_VERSION:-0.40.22}
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      - OLLAMA_HOST=ollama:11434
+    entrypoint: ["ollama", "pull", "${MODEL:-llama3.1:8b}"]
+    restart: "no"
+
+  bench:
+    build: .
+    depends_on:
+      pull:
+        condition: service_completed_successfully
+    environment:
+      - OLLAMA_HOST=http://ollama:11434
+      - GIT_COMMIT=${GIT_COMMIT:-desconegut}
+    volumes:
+      - ./results:/app/results
+    command: ["--backend", "ollama", "--model", "${MODEL:-llama3.1:8b}", "--run-id", "${RUN_ID:-final}"]
+
+volumes:
+  ollama:
