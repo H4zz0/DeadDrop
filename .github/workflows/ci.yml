@@ -1,0 +1,37 @@
+name: CI
+
+# A cada push i Pull Request: tests, corpus reproduïble i prova de punta a punta amb l'LLM simulat.
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Tests de les tres parts
+        run: python -m unittest discover -s tests -v
+
+      - name: El corpus es regenera idèntic
+        if: hashFiles('corpus/generate_corpus.py') != ''
+        run: |
+          python -m corpus.generate_corpus
+          git diff --exit-code -- corpus/
+
+      - name: Prova de punta a punta amb l'LLM simulat
+        if: hashFiles('bench/run.py') != '' && hashFiles('agent/agent.py') != '' && hashFiles('corpus/tasks.jsonl') != ''
+        run: python -m bench.run --backend mock --run-id ci-mock --out /tmp/results --limit 20
+
+      - name: Desa l'informe de la prova
+        if: hashFiles('bench/run.py') != '' && hashFiles('agent/agent.py') != '' && hashFiles('corpus/tasks.jsonl') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: informe-prova-mock
+          path: /tmp/results/ci-mock/

@@ -1,0 +1,6 @@
+# Finals de línia LF a tot arreu: així els sha256 del corpus són iguals a Windows i Linux.
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.svg text eol=lf
