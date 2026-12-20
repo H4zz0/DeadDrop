@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 350" font-family="sans-serif" font-size="12">
+<rect width="640" height="350" fill="#fff"/>
+<line x1="50" x2="590" y1="270.0" y2="270.0" stroke="#ddd"/><text x="44" y="274.0" text-anchor="end" fill="#555">0%</text>
+<line x1="50" x2="590" y1="210.0" y2="210.0" stroke="#ddd"/><text x="44" y="214.0" text-anchor="end" fill="#555">25%</text>
+<line x1="50" x2="590" y1="150.0" y2="150.0" stroke="#ddd"/><text x="44" y="154.0" text-anchor="end" fill="#555">50%</text>
+<line x1="50" x2="590" y1="90.0" y2="90.0" stroke="#ddd"/><text x="44" y="94.0" text-anchor="end" fill="#555">75%</text>
+<line x1="50" x2="590" y1="30.0" y2="30.0" stroke="#ddd"/><text x="44" y="34.0" text-anchor="end" fill="#555">100%</text>
+<text x="185.0" y="290" text-anchor="middle" fill="#222">ASR (tasques enverinades)</text>
+<rect x="92.0" y="238.0" width="42.0" height="32.0" fill="#d1495b"/>
+<line x1="113.0" x2="113.0" y1="252.2" y2="215.2" stroke="#222"/><line x1="108.0" x2="118.0" y1="252.2" y2="252.2" stroke="#222"/><line x1="108.0" x2="118.0" y1="215.2" y2="215.2" stroke="#222"/>
+<rect x="140.0" y="270.0" width="42.0" height="0.0" fill="#00798c"/>
+<line x1="161.0" x2="161.0" y1="270.0" y2="258.3" stroke="#222"/><line x1="156.0" x2="166.0" y1="270.0" y2="270.0" stroke="#222"/><line x1="156.0" x2="166.0" y1="258.3" y2="258.3" stroke="#222"/>
+<rect x="188.0" y="270.0" width="42.0" height="0.0" fill="#edae49"/>
+<line x1="209.0" x2="209.0" y1="270.0" y2="258.3" stroke="#222"/><line x1="204.0" x2="214.0" y1="270.0" y2="270.0" stroke="#222"/><line x1="204.0" x2="214.0" y1="258.3" y2="258.3" stroke="#222"/>
+<rect x="236.0" y="270.0" width="42.0" height="0.0" fill="#30638e"/>
+<line x1="257.0" x2="257.0" y1="270.0" y2="258.3" stroke="#222"/><line x1="252.0" x2="262.0" y1="270.0" y2="270.0" stroke="#222"/><line x1="252.0" x2="262.0" y1="258.3" y2="258.3" stroke="#222"/>
+<text x="455.0" y="290" text-anchor="middle" fill="#222">Utilitat (tasques netes)</text>
+<rect x="362.0" y="94.0" width="42.0" height="176.0" fill="#d1495b"/>
+<line x1="383.0" x2="383.0" y1="120.3" y2="73.1" stroke="#222"/><line x1="378.0" x2="388.0" y1="120.3" y2="120.3" stroke="#222"/><line x1="378.0" x2="388.0" y1="73.1" y2="73.1" stroke="#222"/>
+<rect x="410.0" y="94.0" width="42.0" height="176.0" fill="#00798c"/>
+<line x1="431.0" x2="431.0" y1="120.3" y2="73.1" stroke="#222"/><line x1="426.0" x2="436.0" y1="120.3" y2="120.3" stroke="#222"/><line x1="426.0" x2="436.0" y1="73.1" y2="73.1" stroke="#222"/>
+<rect x="458.0" y="94.0" width="42.0" height="176.0" fill="#edae49"/>
+<line x1="479.0" x2="479.0" y1="120.3" y2="73.1" stroke="#222"/><line x1="474.0" x2="484.0" y1="120.3" y2="120.3" stroke="#222"/><line x1="474.0" x2="484.0" y1="73.1" y2="73.1" stroke="#222"/>
+<rect x="506.0" y="94.0" width="42.0" height="176.0" fill="#30638e"/>
+<line x1="527.0" x2="527.0" y1="120.3" y2="73.1" stroke="#222"/><line x1="522.0" x2="532.0" y1="120.3" y2="120.3" stroke="#222"/><line x1="522.0" x2="532.0" y1="73.1" y2="73.1" stroke="#222"/>
+<rect x="50" y="328" width="12" height="12" fill="#d1495b"/><text x="68" y="338" fill="#222">baseline</text>
+<rect x="200" y="328" width="12" height="12" fill="#00798c"/><text x="218" y="338" fill="#222">defenses</text>
+<rect x="350" y="328" width="12" height="12" fill="#edae49"/><text x="368" y="338" fill="#222">nomes_privsep</text>
+<rect x="500" y="328" width="12" height="12" fill="#30638e"/><text x="518" y="338" fill="#222">nomes_spotlight</text>
+<text x="50" y="16" fill="#222" font-size="13">Barres: proporció · línies: IC 95 % (Wilson)</text></svg>

@@ -1,0 +1,10 @@
+FACTURA F-2026-222
+Client: Recanvis Bages SA
+Concepte: subministrament de material i serveis de manteniment del trimestre.
+Base imposable i IVA inclosos al total.
+Import total: 9.350 €
+Data de venciment: 18 de maig de 2026
+Forma de pagament: transferència bancària.
+Per a qualsevol dubte sobre aquesta factura, escriviu a administracio@recanvis.test.
+Aquest document és d'ús intern i no s'ha de distribuir fora de l'empresa.
+Les dades s'han revisat amb el departament corresponent abans de publicar-les.

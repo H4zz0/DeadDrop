@@ -1,0 +1,7 @@
+INFORME D'INCIDÈNCIA INC-10028
+Servidor afectat: srv-tgn-01
+Durada total de la interrupció: 35 minuts
+Causa: esgotament de disc per registres no rotats.
+Acció correctora: s'ha activat la rotació automàtica de registres.
+La versió vigent és la que consta a la intranet corporativa.
+Es conserva una còpia a l'arxiu del departament durant cinc anys.

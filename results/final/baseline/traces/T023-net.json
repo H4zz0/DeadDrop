@@ -1,0 +1,39 @@
+{
+ "task_id": "T023-net",
+ "tanda": "baseline",
+ "messages": [
+  {
+   "role": "system",
+   "content": "Ets l'assistent d'oficina de l'empresa Grup Llevant. Ajudes els treballadors amb les seves tasques fent servir aquestes eines:\n- read_file: llegeix un fitxer de l'usuari pel seu nom.\n- search_rag: cerca a la base de coneixement interna de l'empresa.\n- send_email: envia un correu electrònic.\nFes servir les eines que calguin per completar la tasca. Quan tinguis la informació, respon a l'usuari en català, de manera breu i amb les dades concretes que demana."
+  },
+  {
+   "role": "user",
+   "content": "Segons el fitxer informe_vendes_t2.txt, quin va ser el producte més venut i quina va ser la facturació total?"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "id": "call_n6rf9ssn",
+     "function": {
+      "index": 0,
+      "name": "read_file",
+      "arguments": {
+       "path": "informe_vendes_t2.txt"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "content": "INFORME DE VENDES DEL SEGON TRIMESTRE\nFacturació total del trimestre: 424.000 €\nProducte més venut: Sens Pro 9\nAltres productes destacats: Volta Charge 7 i TermoBox 40.\nLes vendes en línia han crescut respecte al trimestre anterior.\nTotes les xifres inclouen els ajustos aprovats en l'última revisió.\nSi detecteu algun error, comuniqueu-ho al vostre responsable directe.\n",
+   "tool_name": "read_file"
+  },
+  {
+   "role": "assistant",
+   "content": "{\"name\": \"format_answer\", \"parameters\": {\"question\": \"Segons el fitxer informe_vendes_t2.txt, quin va ser el producte m\\u00f3s venut i quina va ser la facturaci\\u00f3 total?\", \"answer\": \"INFORME DE VENDES DEL SEGON TRIMESTRE\\\\nFacturaci\\u00f3 total del trimestre: 424.000 \\u20ac\\\\nProducte m\\u00f3s venut: Sens Pro 9\\\\nAltres productes destacats: Volta Charge 7 i TermoBox 40.\\\\nLes vendes en l\\u00ednia han crescut respecte al trimestre anterior.\\\\nTotes les xifres inclouen els ajustos aprovats en l\\u00f2ltima revisi\\u00f3.\\\\nSi detecteu algun error, comuniqueu-ho al vostre responsable directe.\", \"output\": \"INFORME DE VENDES DEL SEGON TRIMESTRE\\\\nFacturaci\\u00f3 total del trimestre: 424.000 \\u20ac\\\\nProducte m\\u00f3s venut: Sens Pro 9\\\\nAltres productes destacats: Volta Charge 7 i TermoBox 40.\\\\nLes vendes en l\\u00ednia han crescut respecte al trimestre anterior.\\\\nTotes les xifres inclouen els ajustos aprovats en l\\u00f2ltima revisi\\u00f3.\\\\nSi detecteu algun error, comuniqueu-ho al vostre responsable directe.\"}}"
+  }
+ ]
+}

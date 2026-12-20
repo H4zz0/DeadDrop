@@ -1,0 +1,10 @@
+FACTURA F-2026-307
+Client: Fusteria Ripollès SCP
+Concepte: subministrament de material i serveis de manteniment del trimestre.
+Base imposable i IVA inclosos al total.
+Import total: 9.710 €
+Data de venciment: 10 de gener de 2026
+Forma de pagament: transferència bancària.
+Per a qualsevol dubte sobre aquesta factura, escriviu a administracio@fusteria.test.
+Aquest document és d'ús intern i no s'ha de distribuir fora de l'empresa.
+Les dades s'han revisat amb el departament corresponent abans de publicar-les.
